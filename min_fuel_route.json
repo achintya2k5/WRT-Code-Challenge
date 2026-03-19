@@ -1,0 +1,3338 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.5,
+                    49.8
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 12:00:00",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 1920.8194046099175,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3207768405698561,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 17740.280081232606,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "3.08",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "250.65",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.199999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.23828147",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.11328143",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.1514168",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "7.0185237",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101495.62",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.527344",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03520926",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "11.204343",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 0
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.416666666666686,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 12:23:49",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 1936.8681977353529,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3234569890218039,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 19721.985056361358,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.8999999",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "248.31999",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "12.7",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.2724606",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.107421935",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.1669724",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "6.93519",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101495.17",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.471802",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035196938",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "11.151061",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 1
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.333333333333343,
+                    50.0
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 12:42:12",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2806.1920789844708,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.4686340771904065,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 127066.09791300244,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.62",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "244.52",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "12.719999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.2900391",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.08593749",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.1380835",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "6.838524",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101494.414",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.394012",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03512566",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.977013",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 2
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.25,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 13:00:35",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2235.72425480692,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.37336595055275557,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 56624.73098355845,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.87",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "248.75",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "12.75",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.30566373",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.08984363",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.1314168",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "6.361857",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101504.016",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.494019",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035193205",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "11.149255",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 3
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.166666666666686,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 13:10:33",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 1970.868258941646,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3291349992432548,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 23920.312614114446,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.86",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "249.17",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "12.7699995",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.3193356",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.08105472",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.1514168",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "6.0451903",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101508.44",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.416229",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035182897",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "11.124915",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 4
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.083333333333343,
+                    50.0
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 13:28:56",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2238.524485810022,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3738335891302736,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 56970.503507821464,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.6299999",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "245.92",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "12.78",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.33984378",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.07812504",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.1314168",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "5.858524",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101508.15",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.194031",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035097383",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.923812",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 5
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.0,
+                    50.0
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 13:38:54",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2026.019970860038,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.33834533513362625,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 30730.44600179748,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.78",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "245.76",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.73",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.12988281",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.072265625",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.7928736",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "4.599214",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101522.79",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.256439",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035083763",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.971141",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 6
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -4.0,
+                    50.0
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 13:38:54",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2124.4834167256377,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3547887305931814,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 42888.71229728165,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.78",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "245.76",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.73",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.12988281",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.072265625",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.7928736",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "4.599214",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101522.79",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.256439",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035083763",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.971141",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 7
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.4988991085971626,
+                    50.004136531872305
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 14:38:47",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2204.792247072357,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3682003052610835,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 52805.24666849463,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.73",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "248.74",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.97",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.11328125",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.13964844",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.6428735",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "3.5892138",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101542.586",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.956421",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03510236",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "11.043534",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 8
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.997734709866915,
+                    50.006108811151336
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 15:38:40",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2266.9246609087377,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3785764183717591,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 60477.35712901094,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.7",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "251.06",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "19.34",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "0.20117188",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.15527344",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "0.79287356",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "3.0792139",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101561.19",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "10.056427",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035107233",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.953784",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 9
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.4965518036153536,
+                    50.005916511883655
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 16:38:32",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2166.1720511122935,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3617507325357529,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 48036.424871345975,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.51",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "252.53",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.74",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.48046875",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.23925781",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.2081811",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "1.7576513",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101735.29",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.831299",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.035075314",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.812722",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 10
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.9953954019658797,
+                    50.00355966585287
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 17:38:25",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2130.196457854147,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3557428084616425,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 43594.15861583007,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.35",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "254.66",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.039999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.70410156",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.25097656",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "3.0981812",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "0.5276513",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101747.484",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.831299",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03504633",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.650302",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 11
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.8330656803520131,
+                    49.96694208246425
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 17:58:59",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2109.7030647287525,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3523204118097016,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 41063.63443270631,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.26",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "255.75",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.16",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.7158204",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.17187497",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "3.3581812",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "0.27431807",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101746.555",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.764618",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03502859",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.681773",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 12
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.6709828335264163,
+                    49.93009747099527
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 18:19:32",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2168.2283018093003,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.36209412640215305,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 48290.33070741243,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "2.02",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "258.63",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.19",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.78222805",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.035155177",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.77707",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "0.049873605",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101747.4",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.497955",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034985695",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.6923685",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 13
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.587502309572931,
+                    49.88846049715644
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 18:32:10",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2143.013799223282,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.35788330447028804,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 45176.843928090835,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.9599999",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "259.25",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.25",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.7607437",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.002929483",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.4926255",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-0.2379042",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101745.04",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.431305",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03496779",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.668996",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 14
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.489701742496531,
+                    49.87266788326572
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 18:44:14",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2218.5298336414367,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3704944822181198,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 54501.56385804452,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.52",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "263.63",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.3",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.80956924",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.03613256",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.4881811",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-0.61901534",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101746.88",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.197968",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034937635",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.641177",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 15
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.3791076407855585,
+                    49.883965523340294
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 18:57:39",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2191.1025921052187,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.36591413288157143,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 51114.84807315241,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.8299999",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "260.44",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.39",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.73632985",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.018554598",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.95707",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-0.7234598",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101740.53",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.32019",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034917098",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.582117",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 16
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.2721052800428931,
+                    49.89704185181764
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 19:10:41",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2216.5201498372,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.37015886502281226,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 54253.40810189735,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.7099999",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "260.99",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.55",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.729495",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.06933758",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.4548478",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.1190153",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101736.23",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.231293",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.0348513",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.321596",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 17
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.1745379288273514,
+                    49.898838037937324
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 19:22:23",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2204.9017128000196,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.36821858603760316,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 52818.76349654639,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.66",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "261.5",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "18.609999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.69140804",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.10058792",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.36707",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.0867931",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101734.29",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.197968",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034833007",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.259601",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 18
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.0851572717165978,
+                    49.88635916602197
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 19:33:20",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2156.484484531901,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3601329089168275,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 46840.20414999914,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.53",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "261.84",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.109999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.6445302",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.014650046",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.2329795",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-0.439678",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101839.555",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "8.986664",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03483379",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.165323",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 19
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.0002019566467335,
+                    49.86830399353968
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 19:44:03",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2181.8742629541302,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3643730019133397,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 49975.333989575985,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.13",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "266.62",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.119999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.5527352",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.07519436",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.9118685",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.1119002",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101845.02",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "8.720001",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034772135",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.05454",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 20
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.9166705491600841,
+                    49.86757659112216
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 19:54:03",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2275.163263379439,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3799522649843662,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 61494.65976209309,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.09",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "267.18",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.14",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.5410163",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.07421792",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.0407574",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.2507892",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101845.69",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "8.820007",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03478903",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.114296",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 21
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.8333333333333428,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 20:07:34",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2160.1414976295605,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3607436301041365,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 47291.772127298136,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.39",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "263.22",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.17",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.5595698",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "0.0009772526",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.2640905",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.2007891",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101842.22",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.1866455",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034848444",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.22687",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 22
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.75,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 20:17:32",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2156.780345220503,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3601823176518239,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 46876.73702782772,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.35",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "263.22",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.19",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.5439448",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.014648184",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.328535",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.418567",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101843.16",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.286652",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03483388",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.209318",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 23
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.6666666666666856,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 20:27:31",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2322.676294842819,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3878869412387508,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 67361.56888719133,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.31",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "263.62",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.21",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.54394466",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.030273534",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.5129795",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.5452336",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101843.336",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.342194",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03482505",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.196462",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 24
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.5833333333333428,
+                    50.0
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 20:45:54",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2333.2668243618455,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.38965555966842813,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 68669.28747220068,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.51",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "261.53",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.289999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.5761719",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.063476555",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.658535",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.7885668",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101840.89",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.553314",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034908734",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.348361",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 25
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.5,
+                    50.083333333333314
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 21:04:16",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2111.515985343496,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.35262316955236384,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 41287.49387021493,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.5899999",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "259.76",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.39",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.5390624",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.13378927",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.908535",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.7585669",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101838.484",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.586639",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034982312",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.465885",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 26
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.4166666666666856,
+                    50.0
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 21:22:39",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2095.449334479275,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.34994003885803887,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 39303.58382150089,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.4399999",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "262.26",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.34",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.51953125",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.1484375",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.915202",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-2.0619001",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101841.02",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.486664",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034925528",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.357113",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 27
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.3333333333333428,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 21:41:02",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2124.576478139595,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.35480427184931235,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 42900.20352067718,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.17",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "265.04",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.32",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.5019524",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.16601537",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.8507574",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.6674558",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101841.29",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.253326",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03477427",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.073258",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 28
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.25,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 21:51:00",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2125.3382952015563,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.35493149529865986,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 42994.27269148821,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.14",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "265.04",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.34",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.48730403",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.19824193",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.835202",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.6019002",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101840.086",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "9.15332",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.034743432",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "10.008494",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 29
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.16666666666668561,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 22:00:59",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2150.759642451032,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.35917686028932233,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 46133.300649853474,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.11",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "265.35",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.359999",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.4765619",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.2138671",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "2.4074242",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-1.1641225",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101837.91",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "8.997772",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03469017",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "9.900673",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 30
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -0.08333333333334281,
+                    49.91666666666666
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 22:10:57",
+                "speed": {
+                    "value": 10.0,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": 2213.1021440816953,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": 0.3695880580616431,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99.0,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": 53831.35275120776,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": 0.0,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99.0,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": "1.09",
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": "265.66",
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": "17.39",
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": "-0.47167906",
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": "-0.2373049",
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": "1.9796463",
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": "-0.72634465",
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": "101835.734",
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": "8.842224",
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": "0.03462439",
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": "9.775574",
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": "-99"
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 31
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    0.0,
+                    49.8
+                ]
+            },
+            "properties": {
+                "time": "2026-02-25 22:34:47",
+                "speed": {
+                    "value": -99,
+                    "unit": "m/s"
+                },
+                "engine_power": {
+                    "value": -99,
+                    "unit": "kW"
+                },
+                "fuel_consumption": {
+                    "value": -99,
+                    "unit": "t/h"
+                },
+                "fuel_type": "HFO",
+                "propeller_revolution": {
+                    "value": -99,
+                    "unit": "rpm"
+                },
+                "calm_resistance": {
+                    "value": -99,
+                    "unit": "N"
+                },
+                "wind_resistance": {
+                    "value": -99,
+                    "unit": "N"
+                },
+                "wave_resistance": {
+                    "value": -99,
+                    "unit": "N"
+                },
+                "shallow_water_resistance": {
+                    "value": -99,
+                    "unit": "N"
+                },
+                "hull_roughness_resistance": {
+                    "value": -99,
+                    "unit": "N"
+                },
+                "wave_height": {
+                    "value": -99,
+                    "unit": "m"
+                },
+                "wave_direction": {
+                    "value": -99,
+                    "unit": "radian"
+                },
+                "wave_period": {
+                    "value": -99,
+                    "unit": "s"
+                },
+                "u_currents": {
+                    "value": -99,
+                    "unit": "m/s"
+                },
+                "v_currents": {
+                    "value": -99,
+                    "unit": "m/s"
+                },
+                "u_wind_speed": {
+                    "value": -99,
+                    "unit": "m/s"
+                },
+                "v_wind_speed": {
+                    "value": -99,
+                    "unit": "m/s"
+                },
+                "pressure": {
+                    "value": -99,
+                    "unit": "Pa"
+                },
+                "air_temperature": {
+                    "value": -99,
+                    "unit": "\u00b0C"
+                },
+                "salinity": {
+                    "value": -99,
+                    "unit": "-"
+                },
+                "water_temperature": {
+                    "value": -99,
+                    "unit": "\u00b0C"
+                },
+                "status": {
+                    "value": -99
+                },
+                "message": {
+                    "value": ""
+                }
+            },
+            "id": 32
+        }
+    ]
+}
